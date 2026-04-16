@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <a href="index.html">Home</a>
+    <h1>Agendamento para banho e tosa</h1>
+    <h2>Faça o seu agendamento com pelo menos 48 horas de antecedência</h2>
+
+    <fieldset>
+        <legend>Identificação do dono do animal</legend>
+        <div>
+                    <label>nome:</label>
+                    <input type="text" size="50" maxlength="150" placeholder="Digite o nome completo do dono do animal">
+                </div>
+                <br>
+
+        <div>
+                    <label>Endereço:</label>
+                    <br>
+                    <input type="text" size="50" maxlength="150" placeholder="Digite o endereço">
+                </div>
+                <br>
+        <div>
+                    <label>CEP:</label>
+                    <input type="text" size="20" maxlength="150" placeholder="XXXXX-XXX">
+                    </div>
+                    <br>
+        <div>
+            <label action="">Email: </label>
+            <input type="text" size = "40" maxlength = "150"
+                   placeholder="digite seu endereço de email">
+        
+        </div>
+        <br>
+        <div>
+            <label action="">TEL/CEL:</label>
+                 <input type="number" size = "40" maxlength = "150"
+                        placeholder="99 99999-9999">
+        </div>
+        <br>
+    </fieldset>
+
+    <fieldset>
+                  <legend>Animal</legend>
+        <div>
+                    <label>nome:</label>
+                    <input type="text" size="50" maxlength="150" placeholder="Digite o nome do animal">
+                </div>
+                <br>
+        <div>
+                    <label>Porte do cão:</label>
+                    <input type="radio" name="sexo">
+                    <label>Pequeno</label>
+
+                    <input type="radio" name="sexo">
+                    <label>Médio</label>
+
+                    <input type="radio" name="sexo">
+                    <label>Grande</label>
+                    <br>
+                    <br>
+        <div>
+                    <label>Tipo de tosa:</label>
+                    <select name="opcoes">
+                        <option value="opt1">Nenhuma</option>
+                        <option value="opt1">tosa higiênica</option>
+                        <option value="opt1">tosa bebê </option>
+                        <option value="opt1">tosa na tesoura </option>
+                    </select>
+                </div>
+                <br>
+         <div>
+                    <label>Observações:</label>
+                    <textarea cols="30" rows="3" placeholder="Digite alguma informação do animal se necessário"></textarea>
+                </div>
+                <br>
+</fieldset>
+
+  <fieldset>
+                  <legend>Horário - Obs: Não atendemos aos domingos e às segundas-feiras</legend>
+                <br>
+                   <label>Indique os dias da semana de sua preferência:</label>
+                   <br>
+                   <br>
+        <input type="checkbox">Terça-Feira
+        <input type="checkbox">Quarta-Feira
+        <input type="checkbox">Quinta-Feira
+        <input type="checkbox">Sexta-Feira
+        <input type="checkbox">Sábado
+        <br>
+        <br>
+
+         <label>Primeira opção de horário:</label>
+        <input type="date" placeholder="dd/mm/aaaa">
+        <br>
+        <br>
+        <label>Segunda opção de horário</label>
+        <input type="date" placeholder="dd/mm/aaaa">    
+  </fieldset>
+  <input type="submit" value="Enviar">
+            </form>   
+
+</body>
+</html>
